@@ -1,0 +1,10 @@
+MILLE QUESTIONS — version installable et jouable hors ligne
+
+1. Créez un dépôt GitHub (ou réutilisez celui de vos autres applis).
+2. Déposez-y les 6 fichiers de ce dossier : index.html, sw.js, manifest.webmanifest,
+   icon-180.png, icon-192.png, icon-512.png.
+3. Dans Settings > Pages, choisissez la branche principale comme source.
+4. Sur l'iPhone, ouvrez l'adresse GitHub Pages dans Safari, puis
+   Partager > « Sur l'écran d'accueil ».
+5. Lancez le jeu une fois avec du réseau : il est ensuite enregistré sur le téléphone
+   et fonctionne en mode avion. La progression est sauvegardée automatiquement.
